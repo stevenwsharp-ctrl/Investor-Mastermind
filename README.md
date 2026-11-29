@@ -18,6 +18,7 @@ A large gap between the two values is the signal. Real ROC that is high with low
 
 ## Features
 
+- **Home page** — the front page for all trackers. Shows the newest calls from the top-earning finance Substacks (Michael Burry, Citrini Research, Doomberg), where they agree, and links to each tracker. Edit `voices.js` to update the calls.
 - **Market summaries** — Daily, Week, Month, Quarter, and Annual.
 - **Top 5 longs and Top 5 shorts** — at the top of the Daily view.
 - **Evidence links** — each pick links to its sources.
@@ -49,6 +50,7 @@ open index.html
 | File | Function |
 |------|----------|
 | `index.html` | All of the dashboard (HTML, CSS, and JavaScript) |
+| `voices.js` | Big Voices data for the home page (calls, themes, prices) |
 | `README.md` | This file |
 
 ## Why use Hyperdash
