@@ -1,2 +1,56 @@
 # Investor-Mastermind
-Investment Dashboard
+
+Investment dashboard. It finds stocks before the market sees their change.
+
+**Live site:** https://stevenwsharp-ctrl.github.io/Investor-Mastermind/
+
+## Thesis
+
+Stock prices show the rate of change (ROC) of new spend and capex.
+But the price moves when people **recognize** that ROC, not when the ROC starts.
+
+The dashboard compares two values for each name:
+
+- **Real ROC** — the measured rate of change in spend and capex.
+- **Recognized ROC** — how much the market sees that change now.
+
+A large gap between the two values is the signal. Real ROC that is high with low recognition is a possible long. Recognition that is high with real ROC that falls is a possible short.
+
+## Features
+
+- **Market summaries** — Daily, Week, Month, Quarter, and Annual.
+- **Top 5 longs and Top 5 shorts** — at the top of the Daily view.
+- **Evidence links** — each pick links to its sources.
+- **Human recognition layer** — real ROC versus recognized ROC.
+- **Spiderweb intelligence** — connects data from many sources into one score.
+
+## Related trackers
+
+This is the fourth page in the Mastermind Investor set:
+
+- SOXX-Sniper — SOXL and semiconductor tracker
+- LETF-Sniper — US leveraged and inverse ETF scanner
+- Hyperdash-Cohort-Tracker — markets where profitable and losing cohorts disagree
+
+## Use
+
+Open the live site in a browser. You do not need to install software.
+
+To run it on your computer:
+
+```
+git clone https://github.com/stevenwsharp-ctrl/Investor-Mastermind.git
+cd Investor-Mastermind
+open index.html
+```
+
+## Files
+
+| File | Function |
+|------|----------|
+| `index.html` | All of the dashboard (HTML, CSS, and JavaScript) |
+| `README.md` | This file |
+
+## Disclaimer
+
+This dashboard is for research and education only. It is not financial advice. Do your own research before you trade.
