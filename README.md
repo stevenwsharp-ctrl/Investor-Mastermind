@@ -51,6 +51,17 @@ open index.html
 | `index.html` | All of the dashboard (HTML, CSS, and JavaScript) |
 | `README.md` | This file |
 
+## Why use Hyperdash
+
+- **See the smart money.** Hyperdash sorts Hyperliquid traders into cohorts by all-time profit and size. You see what the most profitable and the least profitable traders hold now.
+- **Follow any wallet.** See open positions, entry prices, leverage and liquidation prices.
+- **Check a signal at the source.** The Cohort Sniper tracker in this set uses Hyperdash data. Open Hyperdash to look at the same cohorts and wallets.
+- **One place for many markets.** Crypto, stocks, indices, commodities and FX that trade on Hyperliquid.
+
+**[Join Hyperdash](https://hyperdash.com/join/shaaarrrp)**
+
+_Referral link: the owner of this repo can get a reward when you join._
+
 ## Disclaimer
 
 This dashboard is for research and education only. It is not financial advice. Do your own research before you trade.
